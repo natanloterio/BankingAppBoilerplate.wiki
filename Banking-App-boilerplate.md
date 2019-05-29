@@ -1,7 +1,9 @@
 # This project aims to provide a beautiful and realiable boilerplate structure to you create an banking app.
 
-
-
+![](https://github.com/natanloterio/BankingAppBoilerplate/blob/master/github_images/Main.jpeg?raw=true)
+![](https://github.com/natanloterio/BankingAppBoilerplate/blob/master/github_images/WhatYouCanHave.jpeg?raw=true)
+![](https://github.com/natanloterio/BankingAppBoilerplate/blob/master/github_images/JustAReminder.jpeg?raw=true)
+![](https://github.com/natanloterio/BankingAppBoilerplate/blob/master/github_images/Presentation.jpeg?raw=true)
 
 ## Technologies used
 * kotlin
