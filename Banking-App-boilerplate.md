@@ -10,12 +10,17 @@
 * expresso
 * mockito
 * roboletric
+* CircleCI
 
 ## How about the architecture?
 We are using the MVP pattern, because it's easier to make unit tests therefore TDD.
 
 ## How to TDD
 You will find the tests folder at <YOUR_WORKSPACE>/BankingApp/app/src/test/. Just copy and paste CreateAccountPresenterUnitTest to have an start.
+
+## Continuous Integration with CircleCI
+[Link](https://circleci.com/gh/natanloterio/BankingAppBoilerplate)
+
 
 _To be continued_
 
